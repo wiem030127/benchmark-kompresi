@@ -1,0 +1,12 @@
+OS            : Windows-11-10.0.26300-SP0
+CPU           : Intel64 Family 6 Model 190 Stepping 0, GenuineIntel
+Jumlah core   : 8
+RAM           : 7.7 GB
+Penyimpanan   : (isi manual: SSD/HDD)
+Python        : 3.13.7
+zstandard     : 0.26.0
+lz4           : 4.4.5
+gzip          : modul bawaan Python, compresslevel=6
+zstd level    : 3 | lz4: default
+File uji      : log_uji.txt (50.6 MB)
+Pengulangan   : n=30, warm-up=3, seed=42
